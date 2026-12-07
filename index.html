@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Student Portfolio</title>
+  <meta name="description" content="Resume and bio-data of a Computer Science student at Bangalore Institute of Technology.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar: the same bar is used on all three pages -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SP</span>
+        Student Portfolio
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><button class="mode-btn" id="modeButton" type="button">Dark Mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Introduction section with a photo placeholder and buttons -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Computer Science and Engineering</p>
+        <h1>Hello, I am <span class="name">[Your Full Name]</span></h1>
+        <p class="lead">
+          A student at Bangalore Institute of Technology. This website is my simple
+          online portfolio, built with HTML, CSS and JavaScript for my college assignment.
+        </p>
+
+        <div class="button-row">
+          <a class="btn" href="resume.html">View My Resume</a>
+          <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
+          <button class="btn btn-outline" id="helloButton" type="button">Say Hello</button>
+        </div>
+      </div>
+
+      <!-- Profile photo placeholder: replace this circle with an <img> tag if needed -->
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <span class="photo-initials">YN</span>
+          <span class="photo-note">Photo placeholder</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome message and quick facts -->
+    <section class="grid-2">
+      <article class="card">
+        <h2 class="section-title">Welcome</h2>
+        <p>
+          Welcome to my portfolio! On the Resume page you can read about my education,
+          technical skills, projects and achievements. The Bio-data page lists my
+          personal details in a simple table.
+        </p>
+        <p>
+          I am currently studying Computer Science and Engineering at Bangalore Institute
+          of Technology. I enjoy learning how websites are built and I am improving my
+          programming skills step by step.
+        </p>
+        <p class="muted">Use the navigation bar or the buttons above to explore the website.</p>
+      </article>
+
+      <aside class="card">
+        <h2 class="section-title">Quick Facts</h2>
+        <ul class="facts">
+          <li><span>Name</span><strong>[Your Full Name]</strong></li>
+          <li><span>College</span><strong>Bangalore Institute of Technology</strong></li>
+          <li><span>Department</span><strong>Computer Science and Engineering</strong></li>
+          <li><span>Email</span><strong>[your.email@example.com]</strong></li>
+        </ul>
+        <a class="text-link" href="resume.html">See my full resume &rarr;</a>
+      </aside>
+    </section>
+
+  </main>
+
+  <!-- Footer shown on every page -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> [Your Full Name]. All rights reserved.</p>
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Student Portfolio</title>
+  <meta name="description" content="Resume of a Computer Science student at Bangalore Institute of Technology.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar: the same bar is used on all three pages -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">SP</span>
+        Student Portfolio
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><button class="mode-btn" id="modeButton" type="button">Dark Mode</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Page title -->
+    <div class="page-head">
+      <p class="eyebrow">Resume</p>
+      <h1>[Your Full Name]</h1>
+      <p class="subtitle">Computer Science and Engineering student at Bangalore Institute of Technology.</p>
+    </div>
+
+    <!-- Career Objective -->
+    <section class="card">
+      <h2 class="section-title">Career Objective</h2>
+      <p>
+        To begin my career in the software industry where I can use my knowledge of
+        programming and web development, keep learning new skills, and contribute to
+        the growth of the organisation I work for.
+      </p>
+    </section>
+
+    <!-- Education details are shown in a table -->
+    <section class="card">
+      <h2 class="section-title">Educational Qualifications</h2>
+      <div class="table-wrap">
+        <table class="wide">
+          <thead>
+            <tr>
+              <th scope="col">Qualification</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Board / University</th>
+              <th scope="col">Year</th>
+              <th scope="col">Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.E. in Computer Science and Engineering</td>
+              <td>Bangalore Institute of Technology</td>
+              <td>[University Name]</td>
+              <td>[Year] &ndash; [Year]</td>
+              <td>[CGPA]</td>
+            </tr>
+            <tr>
+              <td>Pre-University (12th)</td>
+              <td>[College Name]</td>
+              <td>[Board Name]</td>
+              <td>[Year]</td>
+              <td>[Percentage]</td>
+            </tr>
+            <tr>
+              <td>10th (SSLC)</td>
+              <td>[School Name]</td>
+              <td>[Board Name]</td>
+              <td>[Year]</td>
+              <td>[Percentage]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Technical skills -->
+    <section class="card">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="table-wrap">
+        <table class="details-table">
+          <tbody>
+            <tr>
+              <th scope="row">Web Development</th>
+              <td>HTML5, CSS3, JavaScript (basic)</td>
+            </tr>
+            <tr>
+              <th scope="row">Programming</th>
+              <td>[Add your programming language, e.g. C / Python / Java]</td>
+            </tr>
+            <tr>
+              <th scope="row">Tools and Platforms</th>
+              <td>[Add the tools you use, e.g. VS Code, Git, GitHub]</td>
+            </tr>
+            <tr>
+              <th scope="row">Other Skills</th>
+              <td>[Add another skill, e.g. problem solving, communication]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="card">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project">
+        <h3>[Project 1 Title]</h3>
+        <p class="project-meta">Technology used: HTML, CSS, JavaScript</p>
+        <p>[Describe your project in two or three lines: what it does and what you learned.]</p>
+      </div>
+
+      <div class="project">
+        <h3>[Project 2 Title]</h3>
+        <p class="project-meta">Technology used: [Add the technologies you used]</p>
+        <p>[Describe your project in two or three lines: what it does and what you learned.]</p>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="card">
+      <h2 class="section-title">Achievements</h2>
+      <ul class="simple-list">
+        <li>[Achievement 1, e.g. participated in a college coding event]</li>
+        <li>[Achievement 2, e.g. completed an online course]</li>
+        <li>[Achievement 3, e.g. academic merit or sports achievement]</li>
+      </ul>
+    </section>
+
+    <!-- Contact information -->
+    <section class="card">
+      <h2 class="section-title">Contact Information</h2>
+      <div class="table-wrap">
+        <table class="details-table">
+          <tbody>
+            <tr>
+              <th scope="row">Email</th>
+              <td>[your.email@example.com]</td>
+            </tr>
+            <tr>
+              <th scope="row">Phone</th>
+              <td>[+91 00000 00000]</td>
+            </tr>
+            <tr>
+              <th scope="row">Location</th>
+              <td>Bengaluru, Karnataka, India</td>
+            </tr>
+            <tr>
+              <th scope="row">GitHub</th>
+              <td>[github.com/your-username]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="button-row page-links">
+        <a class="btn btn-outline" href="index.html">Back to Home</a>
+        <a class="btn" href="biodata.html">View Bio-data</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer shown on every page -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> [Your Full Name]. All rights reserved.</p>
+      <p>Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
